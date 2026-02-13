@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine's Day ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Quicksand:wght@400;500&family=Noto+Sans+Myanmar:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg-gradient: radial-gradient(circle, #fff0f5 0%, #ffdee9 100%);
+  --soft-pink: #ffb6c1;
+  --dark-pink: #ff69b4;
+  --white: rgba(255, 255, 255, 0.9);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: var(--bg-gradient);
+  font-family: 'Quicksand', sans-serif;
+  overflow-x: hidden;
+}
+
+.container {
+  text-align: center;
+  background: var(--white);
+  padding: 2.5rem;
+  border-radius: 40px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 15px 35px rgba(255, 105, 180, 0.2);
+  max-width: 90%;
+  width: 420px;
+  position: relative;
+  z-index: 1;
+}
+
+h1 {
+  font-family: 'Dancing Script', cursive;
+  color: var(--dark-pink);
+  font-size: 2.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.btn {
+  background-color: var(--soft-pink);
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background-color: var(--dark-pink);
+  transform: scale(1.05);
+}
+
+.btn:disabled {
+  background-color: #ffc0cb;
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.hidden-content {
+  display: none;
+  margin-top: 2rem;
+  padding: 20px;
+  background: white;
+  border-radius: 25px;
+  position: relative;
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.close-btn {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  background: linear-gradient(135deg, #ffb6c1, #ff69b4);
+  border: none;
+  border-radius: 50%;
+  width: 75px;
+  height: 75px;
+  cursor: pointer;
+  font-size: 34px;
+  color: white;
+  box-shadow: 0 10px 25px rgba(255, 105, 180, 0.5);
+  transition: 0.3s;
+  z-index: 10;
+}
+
+.close-btn:hover {
+  transform: scale(1.15);
+}
+
+.burmese-letter {
+  font-family: 'Noto Sans Myanmar', sans-serif;
+  font-size: 1.3rem;
+  line-height: 2;
+  color: #d63384;
+  text-align: left;
+}
+
+/* Floating emojis */
+.decoration {
+  position: fixed;
+  pointer-events: none;
+  animation: float 7s linear infinite;
+  z-index: 999;
+}
+
+@keyframes float {
+  0% { transform: translateY(110vh); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateY(-10vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>Happy Valentine's Day Pr MaMa Yay" ❤️</h1>
+
+<audio id="bgMusic" loop>
+  <source src="dandelions.mp3" type="audio/mp3">
+</audio>
+
+<div class="button-group">
+  <button class="btn" onclick="toggleSection('letter')">Press to Read 💌</button>
+
+  <button class="btn" id="presentBtn" onclick="toggleSection('present')" disabled>
+    Here is Your Present 🎁
+  </button>
+</div>
+
+<div id="letter" class="hidden-content">
+<div class="burmese-letter">
+<!-- Your letter remains unchanged -->
+ဟယ်လို မမရေ ❤️<br><br>
+Happy Valentine’s Day ပါနော် မမ 💕<br><br>
+မောင်လေးရဲ့ အခုနေ့ရက်လေးတွေက မမကြောင့် အရမ်းပျော်ရွှင်နေရပါတယ် မမ"<br><br>
+မောင်လေး ပင်ပန်းတဲ့နေ့တွေ၊ စိတ်အားငယ်နေတဲ့နေ့တွေဆိုလည်း မမနဲ့ စကားပြောလိုက်ရရင် အလိုလို စိတ်လေးပေါ့သွားပြီး ပြန်ပြီးပြုံးနိုင်လာတယ်"<br><br>
+စာသင်နေချိန်မှာတောင် မမရဲ့ပုံလေးကို ခဏလောက်မြင်လိုက်ရရင် မောင်လေး အလိုလို ပြုံးမိနေရတယ် မမ"<br><br>
+မမက မောင်လေးအတွက် တန်ဖိုးထား ချစ်ရတဲ့သူလေးပါ မမ"<br><br>
+မမအတွက်ဆိုရင် ဘာမဆို မောင်လေး တတ်နိုင်သလောက် ကြိုးစားပေးချင်တယ်"<br><br>
+မောင်လေးအပေါ်ကို နွေးနွေးထွေးထွေး၊ ကြင်ကြင်နာနာနဲ့ ဂရုစိုက်ပေးတဲ့အတွက် မမကို အရမ်းချစ်ရပါတယ် မမရေ"<br><br>
+မမခက်ခဲနေတဲ့အချိန်၊ အကူအညီလိုအပ်တဲ့အချိန်တိုင်း မောင်လေး မမဘေးမှာ အမြဲရှိနေမယ်နော်"<br><br>
+မမ စိတ်ညစ်အားငယ်ရင်လည်း ဘာမှမဖြစ်နဲ့နော်… မမနားမှာ မောင်လေး ရှိပါတယ်ဗျာ"<br><br>
+မမရဲ့ ရည်မှန်းချက်ပန်းတိုင်တွေ အကုန် ဖြစ်လာအောင် ကြိုးစားပြီး ဘဝမှာ အောင်မြင်ပျော်ရွှင်နိုင်ပါစေ မမ"<br><br>
+မောင်လေး တောင်းထားတဲ့အဖြေလေးကိုလည်း မကြာခင် ဖြေပေးနိုင်မယ်လို့ မျှော်လင့်ပါတယ်ဗျာ 💗<br><br>
+စာလေးလည်း ရှည်နေပြီမို့ ဒီမှာ အဆုံးသတ်လိုက်ပါတော့မယ်နော် မမရေ"<br><br>
+နောက်ပြီး လက်ဆောင်လှလှလေးကိုလည်း ပြန်ဝင်ကြည့်လိုက်ပါဦးနော် မမ 🎁✨
+</div>
+</div>
+
+<div id="present" class="hidden-content">
+<button class="close-btn" onclick="goBack()">💗</button>
+
+<img id="valImage" src="image.PNG" alt="Special Image">
+
+<p style="color: var(--dark-pink); font-weight: bold; margin-top: 10px;">
+A special surprise for you! ✨
+</p>
+</div>
+
+</div>
+
+<script>
+const music = document.getElementById('bgMusic');
+const presentBtn = document.getElementById('presentBtn');
+
+function toggleSection(id) {
+  document.getElementById('letter').style.display = 'none';
+  document.getElementById('present').style.display = 'none';
+
+  document.getElementById(id).style.display = 'block';
+
+  if (id === 'letter') {
+    music.play().catch(err => console.log(err));
+    presentBtn.disabled = false;
+  }
+
+  if (id === 'present') {
+    music.pause();
+  }
+}
+
+function goBack() {
+  document.getElementById('letter').style.display = 'none';
+  document.getElementById('present').style.display = 'none';
+  music.pause();
+}
+
+function createDecoration() {
+  const items = ['❤️','🍓','🌸','💖','✨'];
+  const decoration = document.createElement('div');
+  decoration.classList.add('decoration');
+  decoration.innerHTML = items[Math.floor(Math.random() * items.length)];
+  decoration.style.left = Math.random() * 100 + 'vw';
+  decoration.style.fontSize = (Math.random() * 25 + 15) + 'px';
+  decoration.style.animationDuration = (Math.random() * 4 + 5) + 's';
+  document.body.appendChild(decoration);
+  setTimeout(() => decoration.remove(), 7000);
+}
+
+for (let i = 0; i < 10; i++) {
+  createDecoration();
+}
+setInterval(createDecoration, 400);
+</script>
+
+</body>
+</html>
